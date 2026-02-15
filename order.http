@@ -1,0 +1,21 @@
+### Create order
+POST http://localhost:8080/api/orders
+Content-Type: application/json
+
+{
+  "customerName": "Jane Doe",
+  "items": [
+    {
+      "productName": "Widget",
+      "sku": "WDG-001",
+      "quantity": 2,
+      "unitPrice": 19.99
+    },
+    {
+      "productName": "Gadget",
+      "sku": "GDG-002",
+      "quantity": 1,
+      "unitPrice": 49.99
+    }
+  ]
+}

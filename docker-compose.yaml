@@ -1,0 +1,11 @@
+services:
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: orders-rabbitmq
+    restart: unless-stopped
+    ports:
+      - "5672:5672"   # AMQP
+      - "15672:15672" # Management UI (http://localhost:15672, mengzhou/password123)
+    environment:
+      RABBITMQ_DEFAULT_USER: mengzhou
+      RABBITMQ_DEFAULT_PASS: password123

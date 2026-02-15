@@ -1,0 +1,14 @@
+spring.application.name: orders-message-consumer
+server.port: 8081
+
+spring.rabbitmq:
+  host: localhost
+  port: 5672
+  username: mengzhou
+  password: password123
+
+# Queue name (must match producer)
+order.queue.name: order.queue
+order.queue.dlq: order.queue.dlq
+order.dlx: order.dlx
+order.dlq.routing-key: order.dead
